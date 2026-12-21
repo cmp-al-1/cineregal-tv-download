@@ -2,11 +2,17 @@
 
 Application pour piloter CineRegal sur Fire OS, Android TV et Google TV avec une télécommande.
 
-**Dernière version : 2.7.0**
+**Dernière version : 2.7.4**
 
 [Télécharger directement l’APK](https://cmp-al-1.github.io/cineregal-tv-download/MYLA-TV.apk) — aucun compte GitHub nécessaire.
 
 [Voir la release et sa somme SHA-256](https://github.com/cmp-al-1/cineregal-tv-download/releases/latest).
+
+## Nouveautés 2.7.4
+
+**Pubs supprimées.** La lecture démarre directement, sans les 4 pubs d'entracte, pour les films comme pour les épisodes. Si le site change de structure ou qu'un flux est indisponible, l'application revient automatiquement au parcours publicitaire existant — sans blocage.
+
+**Site EmberTV.** Le menu, le catalogue, les fiches, les saisons, les épisodes et la recherche suivent le nouveau site `embertv.site` (annoncé par `embertv.live`). La carte « Reprendre », le suivi de lecture et le panneau du lecteur restent disponibles.
 
 ## Nouveautés 2.7.0
 
@@ -16,7 +22,7 @@ Application pour piloter CineRegal sur Fire OS, Android TV et Google TV avec une
 
 **Recommandations par genre.** Action, Comédie, Drame, Horreur, Thriller, Science-Fiction, Animation et Romance, films et séries mélangés, en rangées qui défilent avec la télécommande. Les sections de l’accueil du site restent affichées ensuite.
 
-Les fonctions précédentes restent disponibles : Ma liste sans compte, suivi des épisodes et des saisons, panneau du lecteur (Haut/Bas), Retour qui met en pause, touche du menu personnalisable, adresse active lue depuis [cineregal.live](https://cineregal.live/).
+Les fonctions précédentes restent disponibles : Ma liste sans compte, suivi des épisodes et des saisons, panneau du lecteur (Haut/Bas), Retour qui met en pause, touche du menu personnalisable, adresse active lue depuis [embertv.live](https://embertv.live/).
 
 ## Mises à jour depuis 1.10.0
 
