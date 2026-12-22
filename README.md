@@ -2,11 +2,15 @@
 
 Application pour piloter CineRegal sur Fire OS, Android TV et Google TV avec une télécommande.
 
-**Dernière version : 2.7.7**
+**Dernière version : 2.7.8**
 
 [Télécharger directement l’APK](https://cmp-al-1.github.io/cineregal-tv-download/MYLA-TV.apk) — aucun compte GitHub nécessaire.
 
 [Voir la release et sa somme SHA-256](https://github.com/cmp-al-1/cineregal-tv-download/releases/latest).
+
+## Nouveautés 2.7.8
+
+**« La vidéo ne se charge pas » corrigé.** Pour certains titres dont le premier serveur est en panne (erreur 502) alors que leurs relais fonctionnent — Avengers : Doomsday par exemple — l'application bascule maintenant toute seule sur un relais qui marche, sans que vous ayez à cliquer quoi que ce soit.
 
 ## Nouveautés 2.7.4 → 2.7.7
 
